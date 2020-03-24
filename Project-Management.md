@@ -14,8 +14,8 @@ Specific *do-able* items that result in a change to the website should be create
 ### Workflow
 Generally, the goal is to create a card and move it around from column to column to indicate it's status in the thought and/or development processes. There are some automations setup to move cards around as code is changed, but they can also be moved around manually. Columns are broad to hold a range of information, but generally the column format (for now) is as follows
 
-- Answered (this is temporary, as cards here should eventually be moved to another column like 'completed' depending on how they are resolved)
-- Questions (will be renamed likely, as questions can be raised as 'issues' and dealt with differently)
+- **Answered** (this is temporary, as cards here should eventually be moved to another column depending on what they need, ultimately ending in 'completed')
+- **Discussing** is a place to move issues/cards that aren't ready to be plopped anywhere else
 - **TODO** holds cards for tasks that need to be done
 - **Priority** holds cards from todo list that are actively getting worked on.
 - **Complete** holds cards that are finished/resolved
