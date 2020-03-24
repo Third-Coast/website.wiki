@@ -1,6 +1,6 @@
 First off, as a welcome gesture to a new workflow, we should all try to participate here a lil bit every now and then to ask questions, document solutions, and log activity to create a knowledge base. Hopefully with time, much will be explained so that anyone can look up an answer to any problem they encounter.
 
-This is not gospel, so please edit–-especially if you find typos or any description confusing and in need of revision!
+**This is not gospel, so please edit–-especially if you find typos or any description confusing and in need of revision!**
 
 ## Definitions
 - *Repository* refers to a storage facility for documents that provide a specific utility, ie. the TCF Website repository is where all the code for the web application is stored as it undergoes development
