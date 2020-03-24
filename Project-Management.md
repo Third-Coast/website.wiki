@@ -1,5 +1,7 @@
 First off, as a welcome gesture to a new workflow, we should all try to participate here a lil bit every now and then to ask questions, document solutions, and log activity to create a knowledge base. Hopefully with time, much will be explained so that anyone can look up an answer to any problem they encounter.
 
+This is not gospel, so please edit–-especially if you find typos or any description confusing and in need of revision!
+
 ## Definitions
 - *Repository* refers to a storage facility for documents that provide a specific utility, ie. the TCF Website repository is where all the code for the web application is stored as it undergoes development
 - *Issue* is the name GitHub gives to things that need to be addressed; it can be a bug, question, feature (or any label wanted). Issues can have dialog surrounding the given topic, along with media attachments to provide examples and context.
@@ -26,10 +28,9 @@ Generally, the goal is to create a card and move it around from column to column
 2. Assign the issue to the person you'd like an answer from (can be multiple people as well)
 3. Assign it a label of *question* (you can provide multiple labels if you want)
 4. Add it to the project board (it's the only project at the moment)
-5. Attach to a milestone if you want (we don't have any at the moment, but would be something like "Redesign 2035)
-6. Save Issue
+5. Save Issue
 
-From here, the person assigned the issue will be notified the dialog can start. The issue can be closed when resolved, or labeled differently if the 'question' moves from into something that will be developed further.
+From here, the person assigned the issue will be notified so the dialog can start. The issue can be closed when resolved, or labeled differently if the 'question' moves from into something that will be developed further.
 
 ### Workflow for Development Task
 Create an issue same as above. Try to keep the topic itself broad, like "footer revisions" and then within that, make a checklist of specific items to attend to. This way, an issue may be closed and reopened again at a later date if more work on that topic is desired (and more checklist items added) and it will be added to the project board automatically.
