@@ -8,9 +8,9 @@ The following pages are overview pages—they should not have any highly specifi
 - [Competition](https://www.thirdcoastfestival.org/competition/)
 - [Residency](https://www.thirdcoastfestival.org/residency/)
 
-## How to create a new *edition*
+## How to create a new *edition* method 1
 
-- For competitions, go to `create new competition` in the menu. For Conference and Residency, `Create new happening`
+- Using competition as an example, go to `create new competition` in the bottom admin menu (For Conference and Residency, `Create new happening`)
 - Set the title to be **YYYY *Title used for the yearly events***—so for a far future Conference, it would be *2034 Third Coast Conference*
 - Under `Associations for this {Competition|Happening}`, find the **Edition** section, and click the adjacent button to attach the master edition
   - for TC/RHD, search and select *Third Coast Richard H. Driehaus Competion*
@@ -20,3 +20,6 @@ The following pages are overview pages—they should not have any highly specifi
   - **NOTE: If you have changed any of the parent titles to have specific information (like year) it would be a good idea to change it back, or at least keep it generic enough to represent all editions.**
 - Any reusable content from year to year should be attached as a page by going to the 'Page' section under `Associations for this {Competition|Happening}`. Pages will get a sticky jump-nav drawn on the right-side column. **TIP** find a previous year and see what articles were attached, and attach those same articles to the most current year to save time (and edit/revise from there).
 
+## Creating new edition method 2
+
+If you are on a **landing page**, select 'edit', scroll to the `Associations for...` section find *editions*, click the [+ Competition|Happening] button. Because the edition you are creating won't exist, type in the title completely, and hit enter instead of selecting something from the menu and a new dialog will open, save that, then save the landing page, and the page will be created.
