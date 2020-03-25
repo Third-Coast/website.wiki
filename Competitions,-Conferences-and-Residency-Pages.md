@@ -1,4 +1,4 @@
-These pages all share a common structure, which is that they have an archetype element holding references to each individual elements (typically by year). For example, the [Third Coast Conference Page](https://www.thirdcoastfestival.org/conference/)  collects all the individual years so that they can be grouped as necessary. It is the container, and it has **many editions** The same principle applies to competitions and residency.
+These pages all share a common structure, which is that they have an archetype element holding references to each individual elements (typically by year). For example, the [Third Coast Conference Page](https://www.thirdcoastfestival.org/conference/)  collects all the individual years so that they can be grouped as necessary. It is the container, and it has **many editions**. The same principle applies to competitions and residency.
 
 Conversely, any individual year, say the [2019 Conference](https://www.thirdcoastfestival.org/conference/2019-third-coast-conference) has only **one edition** and it is the overall Third coast Conference page mentioned above. Again, same for competition and residency.
 
