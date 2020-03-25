@@ -1,0 +1,1 @@
+A *database* represents information that has been organized in a way that it can be retrieved easily, usually amenable to getting *queried* in new/unforeseen ways.
